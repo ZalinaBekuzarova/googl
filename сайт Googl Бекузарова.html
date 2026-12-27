@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Google</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            padding: 15px 30px;
+        }
+
+        header a {
+            color: black;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        main {
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .logo {
+            font-size: 70px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 500px;
+            height: 40px;
+            margin-top: 30px;
+            border: 1px solid #ccc;
+            border-radius: 20px;
+            padding: 0 15px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .btn {
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: 1px solid #f1f1f1;
+            border-radius: 4px;
+            background-color: #f8f9fa;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 0 5px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 15px;
+            background-color: #f2f2f2;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#">Gmail</a>
+        <a href="#">Картинки</a>
+    </header>
+
+    <main>
+        <div class="logo">
+            <span style="color: blue">G</span><span style="color: red">o</span><span style="color: orange">o</span><span style="color: blue">g</span><span style="color: green">l</span><span style="color: red">e</span>
+        </div>
+
+        <input type="text" placeholder="Поиск в Google">
+
+        <div class="btn">
+            <button>Поиск в Google</button>
+            <button>Мне повезёт!</button>
+        </div>
+    </main>
+</body>
+</html>
